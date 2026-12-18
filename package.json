@@ -1,0 +1,1 @@
+{"dependencies":{"firebase":"^11.1.0"},"description":"Nourhan World — عالم نورهان: رسائل يومية، أشعار، وصور. خلفية مجرّة هادئة.","devDependencies":{"vite":"^6.0.0"},"name":"nourhan-world-app","private":true,"scripts":{"build":"vite build","dev":"vite","preview":"vite preview"},"type":"module","version":"1.0.0"}
